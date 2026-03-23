@@ -1,0 +1,32 @@
+# Vault API Dependencies
+# Install with: pip install -r 2026-0315-requirements.txt
+
+# Web Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Database - SQLite with vector support
+sqlite-vss>=0.1.0
+
+# Alternative: PostgreSQL with pgvector
+# psycopg2-binary>=2.9.9
+# pgvector>=0.2.3
+
+# Alternative: ChromaDB
+# chromadb>=0.4.15
+
+# Embeddings
+sentence-transformers>=2.2.2
+torch>=2.0.0  # Required by sentence-transformers
+
+# LLM Clients (optional, for RAG queries)
+openai>=1.3.0  # For OpenAI API
+anthropic>=0.7.0  # For Anthropic Claude
+
+# Utilities
+python-dotenv>=1.0.0  # For .env file loading
+pydantic>=2.0.0  # Already included with FastAPI
+
+# Optional: For better performance
+# numpy>=1.24.0  # Usually included with sentence-transformers
+# onnxruntime>=1.16.0  # For faster inference
